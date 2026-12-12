@@ -145,11 +145,13 @@ My own portfolio, hand-built and hand-tuned. Every accessibility flag on PageSpe
 <a href="https://kinfeast.vercel.app"><img src="https://img.shields.io/badge/Live-kinfeast.vercel.app-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live" /></a>
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 The largest thing I've built, and the one I've rewritten the most. A recipe platform with users, chefs, recipes and trending feeds, plus a full admin dashboard for managing users, chefs, recipes, moderation and analytics.
 
-- REST API organized per feature (routes / controllers / services) with parameterized SQL throughout
+- Node.js and Express REST API organized per feature (routes / controllers / services), with parameterized SQL throughout
 - JWT authentication with bcrypt hashing, admin routes guarded server-side
 - Admin dashboard with search and filtering across every entity
 - PageSpeed-tuned: performance, SEO, accessibility and best practices fixed issue by issue
