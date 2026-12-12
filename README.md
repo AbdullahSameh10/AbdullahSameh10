@@ -53,70 +53,7 @@ I also build for the **Arabic web** specifically. Most Arabic sites are English 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,sass,nodejs,express,postgres,mysql,python,cpp,c,java,php,git,github,vercel,figma&perline=11" alt="Tech icons" />
-
-</div>
-
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=180&section=header&text=Abdullah%20Sameh&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0EA5E9&center=true&vCenter=true&width=600&lines=Frontend-focused+Full-Stack+Developer;React+%2B+TypeScript+%2B+SQL;Building+fast%2C+accessible+Arabic+%26+English+web;Open+to+freelance+work" alt="Typing SVG" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=AbdullahSameh10&label=Profile%20views&color=0ea5e9&style=flat" alt="Profile views" />
-&nbsp;
-<img src="https://img.shields.io/github/followers/AbdullahSameh10?label=Followers&color=0ea5e9&logo=github" alt="Followers" />
-&nbsp;
-<img src="https://img.shields.io/github/stars/AbdullahSameh10?label=Stars&color=0ea5e9&logo=github" alt="Stars" />
-&nbsp;
-<img src="https://img.shields.io/badge/Location-Alexandria%2C%20Egypt-0ea5e9?logo=googlemaps&logoColor=white" alt="Location" />
-
-<br/><br/>
-
-<a href="https://abdullahsameh10.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://kinfeast.vercel.app"><img src="https://img.shields.io/badge/KinFeast-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="KinFeast" /></a>
-<a href="https://t.me/Body_Sameh2010"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://wa.me/201019562810"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-
-</div>
-
----
-
-<!-- ═══════════════════ ABOUT ═══════════════════ -->
-
-## 🚀 About Me
-
-<img align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif" width="230" alt="Coding GIF"/>
-
-I'm a **full-stack web developer** from Alexandria, Egypt. I've been writing code since I was a kid, and for the last few years I've been shipping complete products instead of exercises.
-
-I started with plain HTML and CSS, moved through JavaScript and React, and found that what I actually enjoy is the whole chain: the interface someone taps on, the API behind it, the database under that, and the deploy that puts it live.
-
-I work mainly in **React + TypeScript** on the frontend, with **Node and SQL** on the back. I care about the things users feel but never name: how fast a page paints, whether the keyboard can reach the button, whether the Arabic layout breaks at 360px.
-
-I also build for the **Arabic web** specifically. Most Arabic sites are English layouts with Arabic text poured into them, and they look wrong because of it. RTL done properly, in Fusha, with typography that respects the script, is a skill I've spent real time on.
-
-<br clear="right"/>
-
-> **Currently:** building [KinFeast](https://kinfeast.vercel.app), a full-stack recipe platform, and taking freelance work on the side.
-
----
-
-<!-- ═══════════════════ TECH STACK ═══════════════════ -->
-
-## 🔧 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,sass,nodejs,express,postgres,mysql,python,cpp,c,java,php,git,github,vercel,figma&perline=11" alt="Tech icons" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,sass,nodejs,express,postgres,mysql,python,cpp,c,java,php,firebase,git,github,vercel,figma&perline=11" alt="Tech icons" />
 
 </div>
 
@@ -145,6 +82,7 @@ I also build for the **Arabic web** specifically. Most Arabic sites are English 
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-005571?logo=fastapi&logoColor=white)
 
