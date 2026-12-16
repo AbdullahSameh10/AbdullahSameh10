@@ -8,17 +8,17 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=AbdullahSameh10&label=Profile%20views&color=0ea5e9&style=flat" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Eng-AbdullahSameh&label=Profile%20views&color=0ea5e9&style=flat" alt="Profile views" />
 &nbsp;
-<img src="https://img.shields.io/github/followers/AbdullahSameh10?label=Followers&color=0ea5e9&logo=github" alt="Followers" />
+<img src="https://img.shields.io/github/followers/Eng-AbdullahSameh?label=Followers&color=0ea5e9&logo=github" alt="Followers" />
 &nbsp;
-<img src="https://img.shields.io/github/stars/AbdullahSameh10?label=Stars&color=0ea5e9&logo=github" alt="Stars" />
+<img src="https://img.shields.io/github/stars/Eng-AbdullahSameh?label=Stars&color=0ea5e9&logo=github" alt="Stars" />
 &nbsp;
 <img src="https://img.shields.io/badge/Location-Alexandria%2C%20Egypt-0ea5e9?logo=googlemaps&logoColor=white" alt="Location" />
 
 <br/><br/>
 
-<a href="https://abdullahsameh10.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://eng-abdullahsameh.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://kinfeast.vercel.app"><img src="https://img.shields.io/badge/KinFeast-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="KinFeast" /></a>
 <a href="https://t.me/Body_Sameh2010"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 <a href="https://wa.me/201019562810"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
@@ -96,7 +96,7 @@ Authentication, dashboards, admin panels, REST APIs and SQL schemas, built to be
 
 ### 🌐 Portfolio · Personal Site
 
-<a href="https://abdullahsameh10.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Live-abdullahsameh10.github.io-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Live" /></a>
+<a href="https://eng-abdullahsameh.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Live-eng-abdullahsameh.github.io-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Live" /></a>
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
@@ -143,7 +143,7 @@ A small, beginner-friendly table widget for Tkinter. Published because I needed 
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=AbdullahSameh10&hide_border=true&theme=transparent&ring=0EA5E9&fire=0EA5E9&currStreakLabel=0EA5E9" alt="Streak" />
+<img src="https://streak-stats.demolab.com/?user=Eng-AbdullahSameh&hide_border=true&theme=transparent&ring=0EA5E9&fire=0EA5E9&currStreakLabel=0EA5E9" alt="Streak" />
 
 </div>
 
@@ -168,7 +168,7 @@ A small, beginner-friendly table widget for Tkinter. Published because I needed 
 
 <a href="https://wa.me/201019562810"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 <a href="https://t.me/Body_Sameh2010"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://abdullahsameh10.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://eng-abdullahsameh.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=100&section=footer" width="100%" />
 
