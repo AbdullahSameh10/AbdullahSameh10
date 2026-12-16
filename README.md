@@ -138,8 +138,8 @@ A small, beginner-friendly table widget for Tkinter. Published because I needed 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AbdullahSameh10&show_icons=true&rank_icon=github&hide_border=true&theme=transparent&title_color=0EA5E9&icon_color=0EA5E9" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahSameh10&layout=compact&hide_border=true&theme=transparent&title_color=0EA5E9" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Eng-AbdullahSameh&show_icons=true&rank_icon=github&hide_border=true&theme=transparent&title_color=0EA5E9&icon_color=0EA5E9" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eng-AbdullahSameh&layout=compact&hide_border=true&theme=transparent&title_color=0EA5E9" alt="Top Languages" />
 
 <br/>
 
