@@ -16,13 +16,6 @@
 &nbsp;
 <img src="https://img.shields.io/badge/Location-Alexandria%2C%20Egypt-0ea5e9?logo=googlemaps&logoColor=white" alt="Location" />
 
-<br/><br/>
-
-<a href="https://eng-abdullahsameh.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://kinfeast.vercel.app"><img src="https://img.shields.io/badge/KinFeast-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="KinFeast" /></a>
-<a href="https://t.me/Body_Sameh2010"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://wa.me/201019562810"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-
 </div>
 
 ---
@@ -169,6 +162,7 @@ A small, beginner-friendly table widget for Tkinter. Published because I needed 
 <a href="https://wa.me/201019562810"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 <a href="https://t.me/Body_Sameh2010"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 <a href="https://eng-abdullahsameh.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/Eng-AbdullahSameh"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=blue" alt="Portfolio" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=100&section=footer" width="100%" />
 
