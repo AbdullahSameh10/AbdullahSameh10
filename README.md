@@ -89,7 +89,7 @@ Authentication, dashboards, admin panels, REST APIs and SQL schemas, built to be
 
 ### 🌐 Portfolio · Personal Site
 
-<a href="https://eng-abdullahsameh.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Live-eng-abdullahsameh.github.io-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Live" /></a>
+<a href="https://eng-abdullahsameh.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Live-eng--abdullahsameh.github.io-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Live" /></a>
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
@@ -159,11 +159,19 @@ A small, beginner-friendly table widget for Tkinter. Published because I needed 
 
 <h3>Let's build something.</h3>
 
-<a href="https://wa.me/201019562810"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-<a href="https://t.me/Body_Sameh2010"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://eng-abdullahsameh.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/Eng-AbdullahSameh"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=blue" alt="Portfolio" /></a>
+<p align="center">
+  <a href="https://wa.me/201019562810"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://t.me/Body_Sameh2010"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+</p>
+
+<p align="center">
+  <a href="https://eng-abdullahsameh.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/eng-abdullah-sameh"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=blue" alt="LinkedIn" /></a>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=100&section=footer" width="100%" />
 
 </div>
+
